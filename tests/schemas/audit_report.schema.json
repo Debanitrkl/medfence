@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "medfence audit report",
+  "description": "The documented output contract of VerificationReport.to_audit_json() — downstream consumers can validate against this schema.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["overall", "findings", "coverage", "rulepack_version", "refdata_snapshot", "input_hashes"],
+  "properties": {
+    "overall": {"enum": ["pass", "fail", "abstain"]},
+    "coverage": {"type": "number", "minimum": 0, "maximum": 1},
+    "rulepack_version": {"type": "string", "minLength": 1},
+    "refdata_snapshot": {"$ref": "#/$defs/sha256"},
+    "input_hashes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_text", "payload"],
+      "properties": {
+        "source_text": {"$ref": "#/$defs/sha256"},
+        "payload": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "findings": {"type": "array", "items": {"$ref": "#/$defs/finding"}}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"},
+    "finding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["check_id", "field_path", "verdict", "severity", "evidence", "message"],
+      "properties": {
+        "check_id": {"type": "string", "minLength": 1},
+        "field_path": {"type": "string", "pattern": "^\\$"},
+        "verdict": {"enum": ["pass", "fail", "abstain"]},
+        "severity": {"enum": ["critical", "major", "minor"]},
+        "message": {"type": "string"},
+        "evidence": {"$ref": "#/$defs/evidence"}
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "source_span", "matched_text", "refdata_key", "rule_id", "similarity"],
+      "properties": {
+        "kind": {"enum": ["source_span", "refdata_entry", "rule"]},
+        "source_span": {
+          "anyOf": [
+            {"type": "null"},
+            {
+              "type": "array",
+              "prefixItems": [
+                {"type": "integer", "minimum": 0},
+                {"type": "integer", "minimum": 0}
+              ],
+              "items": false,
+              "minItems": 2
+            }
+          ]
+        },
+        "matched_text": {"type": ["string", "null"]},
+        "refdata_key": {"type": ["string", "null"]},
+        "rule_id": {"type": ["string", "null"]},
+        "similarity": {
+          "anyOf": [
+            {"type": "null"},
+            {"type": "number", "minimum": 0, "maximum": 1}
+          ]
+        }
+      }
+    }
+  }
+}
