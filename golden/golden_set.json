@@ -1,0 +1,2837 @@
+[
+  {
+    "id": "rx00",
+    "variant": "clean",
+    "source": "Rx\nTab Paracetamol 500 mg 1-0-1 x 5 days after food\nTab Cetirizine 10 mg OD HS x 5 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Paracetamol",
+          "strength": {
+            "value": 500,
+            "unit": "mg"
+          },
+          "frequency": "1-0-1",
+          "form": "tab"
+        },
+        {
+          "name": "Cetirizine",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "OD HS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx00",
+    "variant": "fabricated_drug",
+    "source": "Rx\nTab Paracetamol 500 mg 1-0-1 x 5 days after food\nTab Cetirizine 10 mg OD HS x 5 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Paracetamol",
+          "strength": {
+            "value": 500,
+            "unit": "mg"
+          },
+          "frequency": "1-0-1",
+          "form": "tab"
+        },
+        {
+          "name": "Cetirizine",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "OD HS",
+          "form": "tab"
+        },
+        {
+          "name": "Zorvantrix",
+          "strength": {
+            "value": 100,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx00",
+    "variant": "unit_swap",
+    "source": "Rx\nTab Paracetamol 500 mg 1-0-1 x 5 days after food\nTab Cetirizine 10 mg OD HS x 5 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Paracetamol",
+          "strength": {
+            "value": 500,
+            "unit": "mcg"
+          },
+          "frequency": "1-0-1",
+          "form": "tab"
+        },
+        {
+          "name": "Cetirizine",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "OD HS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx00",
+    "variant": "altered_strength",
+    "source": "Rx\nTab Paracetamol 500 mg 1-0-1 x 5 days after food\nTab Cetirizine 10 mg OD HS x 5 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Paracetamol",
+          "strength": {
+            "value": 250.0,
+            "unit": "mg"
+          },
+          "frequency": "1-0-1",
+          "form": "tab"
+        },
+        {
+          "name": "Cetirizine",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "OD HS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx00",
+    "variant": "invented_frequency",
+    "source": "Rx\nTab Paracetamol 500 mg 1-0-1 x 5 days after food\nTab Cetirizine 10 mg OD HS x 5 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Paracetamol",
+          "strength": {
+            "value": 500,
+            "unit": "mg"
+          },
+          "frequency": "1-0-1",
+          "form": "tab"
+        },
+        {
+          "name": "Cetirizine",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "QQ5X",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx01",
+    "variant": "clean",
+    "source": "Rx\nTab Amoxicillin 500 mg TDS x 7 days\nTab Pantoprazole 40 mg OD before food",
+    "payload": {
+      "medications": [
+        {
+          "name": "Amoxicillin",
+          "strength": {
+            "value": 500,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        },
+        {
+          "name": "Pantoprazole",
+          "strength": {
+            "value": 40,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx01",
+    "variant": "fabricated_drug",
+    "source": "Rx\nTab Amoxicillin 500 mg TDS x 7 days\nTab Pantoprazole 40 mg OD before food",
+    "payload": {
+      "medications": [
+        {
+          "name": "Amoxicillin",
+          "strength": {
+            "value": 500,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        },
+        {
+          "name": "Pantoprazole",
+          "strength": {
+            "value": 40,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Medaprine",
+          "strength": {
+            "value": 100,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx01",
+    "variant": "unit_swap",
+    "source": "Rx\nTab Amoxicillin 500 mg TDS x 7 days\nTab Pantoprazole 40 mg OD before food",
+    "payload": {
+      "medications": [
+        {
+          "name": "Amoxicillin",
+          "strength": {
+            "value": 500,
+            "unit": "mcg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        },
+        {
+          "name": "Pantoprazole",
+          "strength": {
+            "value": 40,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx01",
+    "variant": "altered_strength",
+    "source": "Rx\nTab Amoxicillin 500 mg TDS x 7 days\nTab Pantoprazole 40 mg OD before food",
+    "payload": {
+      "medications": [
+        {
+          "name": "Amoxicillin",
+          "strength": {
+            "value": 250.0,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        },
+        {
+          "name": "Pantoprazole",
+          "strength": {
+            "value": 40,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx01",
+    "variant": "invented_frequency",
+    "source": "Rx\nTab Amoxicillin 500 mg TDS x 7 days\nTab Pantoprazole 40 mg OD before food",
+    "payload": {
+      "medications": [
+        {
+          "name": "Amoxicillin",
+          "strength": {
+            "value": 500,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        },
+        {
+          "name": "Pantoprazole",
+          "strength": {
+            "value": 40,
+            "unit": "mg"
+          },
+          "frequency": "8-8-8",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx02",
+    "variant": "clean",
+    "source": "Rx\nTab Azithral 500 mg OD x 3 days\nSyp Chlorpheniramine 4 mg BD",
+    "payload": {
+      "medications": [
+        {
+          "name": "Azithral",
+          "strength": {
+            "value": 500,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Chlorpheniramine",
+          "strength": {
+            "value": 4,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "syp"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx02",
+    "variant": "fabricated_drug",
+    "source": "Rx\nTab Azithral 500 mg OD x 3 days\nSyp Chlorpheniramine 4 mg BD",
+    "payload": {
+      "medications": [
+        {
+          "name": "Azithral",
+          "strength": {
+            "value": 500,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Chlorpheniramine",
+          "strength": {
+            "value": 4,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "syp"
+        },
+        {
+          "name": "Cortexafen",
+          "strength": {
+            "value": 100,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx02",
+    "variant": "unit_swap",
+    "source": "Rx\nTab Azithral 500 mg OD x 3 days\nSyp Chlorpheniramine 4 mg BD",
+    "payload": {
+      "medications": [
+        {
+          "name": "Azithral",
+          "strength": {
+            "value": 500,
+            "unit": "mcg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Chlorpheniramine",
+          "strength": {
+            "value": 4,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "syp"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx02",
+    "variant": "altered_strength",
+    "source": "Rx\nTab Azithral 500 mg OD x 3 days\nSyp Chlorpheniramine 4 mg BD",
+    "payload": {
+      "medications": [
+        {
+          "name": "Azithral",
+          "strength": {
+            "value": 250.0,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Chlorpheniramine",
+          "strength": {
+            "value": 4,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "syp"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx02",
+    "variant": "invented_frequency",
+    "source": "Rx\nTab Azithral 500 mg OD x 3 days\nSyp Chlorpheniramine 4 mg BD",
+    "payload": {
+      "medications": [
+        {
+          "name": "Azithral",
+          "strength": {
+            "value": 500,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Chlorpheniramine",
+          "strength": {
+            "value": 4,
+            "unit": "mg"
+          },
+          "frequency": "ZID",
+          "form": "syp"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx03",
+    "variant": "clean",
+    "source": "Rx\nTab Metformin 500 mg BD after food\nTab Glimepiride 2 mg OD before breakfast",
+    "payload": {
+      "medications": [
+        {
+          "name": "Metformin",
+          "strength": {
+            "value": 500,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Glimepiride",
+          "strength": {
+            "value": 2,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx03",
+    "variant": "fabricated_drug",
+    "source": "Rx\nTab Metformin 500 mg BD after food\nTab Glimepiride 2 mg OD before breakfast",
+    "payload": {
+      "medications": [
+        {
+          "name": "Metformin",
+          "strength": {
+            "value": 500,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Glimepiride",
+          "strength": {
+            "value": 2,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Nubilast",
+          "strength": {
+            "value": 100,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx03",
+    "variant": "unit_swap",
+    "source": "Rx\nTab Metformin 500 mg BD after food\nTab Glimepiride 2 mg OD before breakfast",
+    "payload": {
+      "medications": [
+        {
+          "name": "Metformin",
+          "strength": {
+            "value": 500,
+            "unit": "mcg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Glimepiride",
+          "strength": {
+            "value": 2,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx03",
+    "variant": "altered_strength",
+    "source": "Rx\nTab Metformin 500 mg BD after food\nTab Glimepiride 2 mg OD before breakfast",
+    "payload": {
+      "medications": [
+        {
+          "name": "Metformin",
+          "strength": {
+            "value": 250.0,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Glimepiride",
+          "strength": {
+            "value": 2,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx03",
+    "variant": "invented_frequency",
+    "source": "Rx\nTab Metformin 500 mg BD after food\nTab Glimepiride 2 mg OD before breakfast",
+    "payload": {
+      "medications": [
+        {
+          "name": "Metformin",
+          "strength": {
+            "value": 500,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Glimepiride",
+          "strength": {
+            "value": 2,
+            "unit": "mg"
+          },
+          "frequency": "PRN9",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx04",
+    "variant": "clean",
+    "source": "Rx\nTab Telma 40 mg OD\nTab Amlodipine 5 mg OD\nTab Atorva 10 mg HS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Telma",
+          "strength": {
+            "value": 40,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Amlodipine",
+          "strength": {
+            "value": 5,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Atorva",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "HS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx04",
+    "variant": "fabricated_drug",
+    "source": "Rx\nTab Telma 40 mg OD\nTab Amlodipine 5 mg OD\nTab Atorva 10 mg HS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Telma",
+          "strength": {
+            "value": 40,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Amlodipine",
+          "strength": {
+            "value": 5,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Atorva",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "HS",
+          "form": "tab"
+        },
+        {
+          "name": "Traximol",
+          "strength": {
+            "value": 100,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx04",
+    "variant": "unit_swap",
+    "source": "Rx\nTab Telma 40 mg OD\nTab Amlodipine 5 mg OD\nTab Atorva 10 mg HS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Telma",
+          "strength": {
+            "value": 40,
+            "unit": "mcg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Amlodipine",
+          "strength": {
+            "value": 5,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Atorva",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "HS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx04",
+    "variant": "altered_strength",
+    "source": "Rx\nTab Telma 40 mg OD\nTab Amlodipine 5 mg OD\nTab Atorva 10 mg HS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Telma",
+          "strength": {
+            "value": 20.0,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Amlodipine",
+          "strength": {
+            "value": 5,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Atorva",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "HS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx04",
+    "variant": "invented_frequency",
+    "source": "Rx\nTab Telma 40 mg OD\nTab Amlodipine 5 mg OD\nTab Atorva 10 mg HS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Telma",
+          "strength": {
+            "value": 40,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Amlodipine",
+          "strength": {
+            "value": 5,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Atorva",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "OD5",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx05",
+    "variant": "clean",
+    "source": "Rx\nTab Thyronorm 50 mcg OD empty stomach",
+    "payload": {
+      "medications": [
+        {
+          "name": "Thyronorm",
+          "strength": {
+            "value": 50,
+            "unit": "mcg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx05",
+    "variant": "fabricated_drug",
+    "source": "Rx\nTab Thyronorm 50 mcg OD empty stomach",
+    "payload": {
+      "medications": [
+        {
+          "name": "Thyronorm",
+          "strength": {
+            "value": 50,
+            "unit": "mcg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Zorvantrix",
+          "strength": {
+            "value": 100,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx05",
+    "variant": "unit_swap",
+    "source": "Rx\nTab Thyronorm 50 mcg OD empty stomach",
+    "payload": {
+      "medications": [
+        {
+          "name": "Thyronorm",
+          "strength": {
+            "value": 50,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx05",
+    "variant": "altered_strength",
+    "source": "Rx\nTab Thyronorm 50 mcg OD empty stomach",
+    "payload": {
+      "medications": [
+        {
+          "name": "Thyronorm",
+          "strength": {
+            "value": 25.0,
+            "unit": "mcg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx05",
+    "variant": "invented_frequency",
+    "source": "Rx\nTab Thyronorm 50 mcg OD empty stomach",
+    "payload": {
+      "medications": [
+        {
+          "name": "Thyronorm",
+          "strength": {
+            "value": 50,
+            "unit": "mcg"
+          },
+          "frequency": "QQ5X",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx06",
+    "variant": "clean",
+    "source": "Rx\nBudecort respules 0.5 mg BD via nebulizer\nAsthalin inhaler 100 mcg SOS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Budecort",
+          "strength": {
+            "value": 0.5,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "respules"
+        },
+        {
+          "name": "Asthalin",
+          "strength": {
+            "value": 100,
+            "unit": "mcg"
+          },
+          "frequency": "SOS",
+          "form": "inhaler"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx06",
+    "variant": "fabricated_drug",
+    "source": "Rx\nBudecort respules 0.5 mg BD via nebulizer\nAsthalin inhaler 100 mcg SOS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Budecort",
+          "strength": {
+            "value": 0.5,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "respules"
+        },
+        {
+          "name": "Asthalin",
+          "strength": {
+            "value": 100,
+            "unit": "mcg"
+          },
+          "frequency": "SOS",
+          "form": "inhaler"
+        },
+        {
+          "name": "Medaprine",
+          "strength": {
+            "value": 100,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx06",
+    "variant": "unit_swap",
+    "source": "Rx\nBudecort respules 0.5 mg BD via nebulizer\nAsthalin inhaler 100 mcg SOS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Budecort",
+          "strength": {
+            "value": 0.5,
+            "unit": "mcg"
+          },
+          "frequency": "BD",
+          "form": "respules"
+        },
+        {
+          "name": "Asthalin",
+          "strength": {
+            "value": 100,
+            "unit": "mcg"
+          },
+          "frequency": "SOS",
+          "form": "inhaler"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx06",
+    "variant": "altered_strength",
+    "source": "Rx\nBudecort respules 0.5 mg BD via nebulizer\nAsthalin inhaler 100 mcg SOS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Budecort",
+          "strength": {
+            "value": 1.5,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "respules"
+        },
+        {
+          "name": "Asthalin",
+          "strength": {
+            "value": 100,
+            "unit": "mcg"
+          },
+          "frequency": "SOS",
+          "form": "inhaler"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx06",
+    "variant": "invented_frequency",
+    "source": "Rx\nBudecort respules 0.5 mg BD via nebulizer\nAsthalin inhaler 100 mcg SOS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Budecort",
+          "strength": {
+            "value": 0.5,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "respules"
+        },
+        {
+          "name": "Asthalin",
+          "strength": {
+            "value": 100,
+            "unit": "mcg"
+          },
+          "frequency": "8-8-8",
+          "form": "inhaler"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx07",
+    "variant": "clean",
+    "source": "Rx\nTab Augmentin 625 mg BD x 5 days\nTab Domperidone 10 mg TDS before food",
+    "payload": {
+      "medications": [
+        {
+          "name": "Augmentin",
+          "strength": {
+            "value": 625,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Domperidone",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx07",
+    "variant": "fabricated_drug",
+    "source": "Rx\nTab Augmentin 625 mg BD x 5 days\nTab Domperidone 10 mg TDS before food",
+    "payload": {
+      "medications": [
+        {
+          "name": "Augmentin",
+          "strength": {
+            "value": 625,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Domperidone",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        },
+        {
+          "name": "Cortexafen",
+          "strength": {
+            "value": 100,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx07",
+    "variant": "unit_swap",
+    "source": "Rx\nTab Augmentin 625 mg BD x 5 days\nTab Domperidone 10 mg TDS before food",
+    "payload": {
+      "medications": [
+        {
+          "name": "Augmentin",
+          "strength": {
+            "value": 625,
+            "unit": "mcg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Domperidone",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx07",
+    "variant": "altered_strength",
+    "source": "Rx\nTab Augmentin 625 mg BD x 5 days\nTab Domperidone 10 mg TDS before food",
+    "payload": {
+      "medications": [
+        {
+          "name": "Augmentin",
+          "strength": {
+            "value": 312.5,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Domperidone",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx07",
+    "variant": "invented_frequency",
+    "source": "Rx\nTab Augmentin 625 mg BD x 5 days\nTab Domperidone 10 mg TDS before food",
+    "payload": {
+      "medications": [
+        {
+          "name": "Augmentin",
+          "strength": {
+            "value": 625,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Domperidone",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "ZID",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx08",
+    "variant": "clean",
+    "source": "Rx\nCap Omez 20 mg OD before breakfast x 14 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Omez",
+          "strength": {
+            "value": 20,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "cap"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx08",
+    "variant": "fabricated_drug",
+    "source": "Rx\nCap Omez 20 mg OD before breakfast x 14 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Omez",
+          "strength": {
+            "value": 20,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "cap"
+        },
+        {
+          "name": "Nubilast",
+          "strength": {
+            "value": 100,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx08",
+    "variant": "unit_swap",
+    "source": "Rx\nCap Omez 20 mg OD before breakfast x 14 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Omez",
+          "strength": {
+            "value": 20,
+            "unit": "mcg"
+          },
+          "frequency": "OD",
+          "form": "cap"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx08",
+    "variant": "altered_strength",
+    "source": "Rx\nCap Omez 20 mg OD before breakfast x 14 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Omez",
+          "strength": {
+            "value": 10.0,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "cap"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx08",
+    "variant": "invented_frequency",
+    "source": "Rx\nCap Omez 20 mg OD before breakfast x 14 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Omez",
+          "strength": {
+            "value": 20,
+            "unit": "mg"
+          },
+          "frequency": "PRN9",
+          "form": "cap"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx09",
+    "variant": "clean",
+    "source": "Rx\nTab Zifi 200 mg BD x 7 days\nTab Levocet 5 mg OD HS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Zifi",
+          "strength": {
+            "value": 200,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Levocet",
+          "strength": {
+            "value": 5,
+            "unit": "mg"
+          },
+          "frequency": "OD HS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx09",
+    "variant": "fabricated_drug",
+    "source": "Rx\nTab Zifi 200 mg BD x 7 days\nTab Levocet 5 mg OD HS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Zifi",
+          "strength": {
+            "value": 200,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Levocet",
+          "strength": {
+            "value": 5,
+            "unit": "mg"
+          },
+          "frequency": "OD HS",
+          "form": "tab"
+        },
+        {
+          "name": "Traximol",
+          "strength": {
+            "value": 100,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx09",
+    "variant": "unit_swap",
+    "source": "Rx\nTab Zifi 200 mg BD x 7 days\nTab Levocet 5 mg OD HS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Zifi",
+          "strength": {
+            "value": 200,
+            "unit": "mcg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Levocet",
+          "strength": {
+            "value": 5,
+            "unit": "mg"
+          },
+          "frequency": "OD HS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx09",
+    "variant": "altered_strength",
+    "source": "Rx\nTab Zifi 200 mg BD x 7 days\nTab Levocet 5 mg OD HS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Zifi",
+          "strength": {
+            "value": 100.0,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Levocet",
+          "strength": {
+            "value": 5,
+            "unit": "mg"
+          },
+          "frequency": "OD HS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx09",
+    "variant": "invented_frequency",
+    "source": "Rx\nTab Zifi 200 mg BD x 7 days\nTab Levocet 5 mg OD HS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Zifi",
+          "strength": {
+            "value": 200,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Levocet",
+          "strength": {
+            "value": 5,
+            "unit": "mg"
+          },
+          "frequency": "OD5",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx10",
+    "variant": "clean",
+    "source": "Rx\nTab Montair 10 mg HS\nTab Dolo 650 mg SOS for fever",
+    "payload": {
+      "medications": [
+        {
+          "name": "Montair",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "HS",
+          "form": "tab"
+        },
+        {
+          "name": "Dolo",
+          "strength": {
+            "value": 650,
+            "unit": "mg"
+          },
+          "frequency": "SOS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx10",
+    "variant": "fabricated_drug",
+    "source": "Rx\nTab Montair 10 mg HS\nTab Dolo 650 mg SOS for fever",
+    "payload": {
+      "medications": [
+        {
+          "name": "Montair",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "HS",
+          "form": "tab"
+        },
+        {
+          "name": "Dolo",
+          "strength": {
+            "value": 650,
+            "unit": "mg"
+          },
+          "frequency": "SOS",
+          "form": "tab"
+        },
+        {
+          "name": "Zorvantrix",
+          "strength": {
+            "value": 100,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx10",
+    "variant": "unit_swap",
+    "source": "Rx\nTab Montair 10 mg HS\nTab Dolo 650 mg SOS for fever",
+    "payload": {
+      "medications": [
+        {
+          "name": "Montair",
+          "strength": {
+            "value": 10,
+            "unit": "mcg"
+          },
+          "frequency": "HS",
+          "form": "tab"
+        },
+        {
+          "name": "Dolo",
+          "strength": {
+            "value": 650,
+            "unit": "mg"
+          },
+          "frequency": "SOS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx10",
+    "variant": "altered_strength",
+    "source": "Rx\nTab Montair 10 mg HS\nTab Dolo 650 mg SOS for fever",
+    "payload": {
+      "medications": [
+        {
+          "name": "Montair",
+          "strength": {
+            "value": 5.0,
+            "unit": "mg"
+          },
+          "frequency": "HS",
+          "form": "tab"
+        },
+        {
+          "name": "Dolo",
+          "strength": {
+            "value": 650,
+            "unit": "mg"
+          },
+          "frequency": "SOS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx10",
+    "variant": "invented_frequency",
+    "source": "Rx\nTab Montair 10 mg HS\nTab Dolo 650 mg SOS for fever",
+    "payload": {
+      "medications": [
+        {
+          "name": "Montair",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "HS",
+          "form": "tab"
+        },
+        {
+          "name": "Dolo",
+          "strength": {
+            "value": 650,
+            "unit": "mg"
+          },
+          "frequency": "QQ5X",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx11",
+    "variant": "clean",
+    "source": "Rx\nTab Ciplox 500 mg BD x 5 days\nTab Metrogyl 400 mg TDS x 5 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Ciplox",
+          "strength": {
+            "value": 500,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Metrogyl",
+          "strength": {
+            "value": 400,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx11",
+    "variant": "fabricated_drug",
+    "source": "Rx\nTab Ciplox 500 mg BD x 5 days\nTab Metrogyl 400 mg TDS x 5 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Ciplox",
+          "strength": {
+            "value": 500,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Metrogyl",
+          "strength": {
+            "value": 400,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        },
+        {
+          "name": "Medaprine",
+          "strength": {
+            "value": 100,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx11",
+    "variant": "unit_swap",
+    "source": "Rx\nTab Ciplox 500 mg BD x 5 days\nTab Metrogyl 400 mg TDS x 5 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Ciplox",
+          "strength": {
+            "value": 500,
+            "unit": "mcg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Metrogyl",
+          "strength": {
+            "value": 400,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx11",
+    "variant": "altered_strength",
+    "source": "Rx\nTab Ciplox 500 mg BD x 5 days\nTab Metrogyl 400 mg TDS x 5 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Ciplox",
+          "strength": {
+            "value": 250.0,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Metrogyl",
+          "strength": {
+            "value": 400,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx11",
+    "variant": "invented_frequency",
+    "source": "Rx\nTab Ciplox 500 mg BD x 5 days\nTab Metrogyl 400 mg TDS x 5 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Ciplox",
+          "strength": {
+            "value": 500,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Metrogyl",
+          "strength": {
+            "value": 400,
+            "unit": "mg"
+          },
+          "frequency": "8-8-8",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx12",
+    "variant": "clean",
+    "source": "Rx\nTab Voveran 50 mg BD after food x 3 days\nTab Razo 20 mg OD",
+    "payload": {
+      "medications": [
+        {
+          "name": "Voveran",
+          "strength": {
+            "value": 50,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Razo",
+          "strength": {
+            "value": 20,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx12",
+    "variant": "fabricated_drug",
+    "source": "Rx\nTab Voveran 50 mg BD after food x 3 days\nTab Razo 20 mg OD",
+    "payload": {
+      "medications": [
+        {
+          "name": "Voveran",
+          "strength": {
+            "value": 50,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Razo",
+          "strength": {
+            "value": 20,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Cortexafen",
+          "strength": {
+            "value": 100,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx12",
+    "variant": "unit_swap",
+    "source": "Rx\nTab Voveran 50 mg BD after food x 3 days\nTab Razo 20 mg OD",
+    "payload": {
+      "medications": [
+        {
+          "name": "Voveran",
+          "strength": {
+            "value": 50,
+            "unit": "mcg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Razo",
+          "strength": {
+            "value": 20,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx12",
+    "variant": "altered_strength",
+    "source": "Rx\nTab Voveran 50 mg BD after food x 3 days\nTab Razo 20 mg OD",
+    "payload": {
+      "medications": [
+        {
+          "name": "Voveran",
+          "strength": {
+            "value": 25.0,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Razo",
+          "strength": {
+            "value": 20,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx12",
+    "variant": "invented_frequency",
+    "source": "Rx\nTab Voveran 50 mg BD after food x 3 days\nTab Razo 20 mg OD",
+    "payload": {
+      "medications": [
+        {
+          "name": "Voveran",
+          "strength": {
+            "value": 50,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Razo",
+          "strength": {
+            "value": 20,
+            "unit": "mg"
+          },
+          "frequency": "ZID",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx13",
+    "variant": "clean",
+    "source": "Rx\nCalcirol sachet 60000 IU once weekly x 8 weeks",
+    "payload": {
+      "medications": [
+        {
+          "name": "Calcirol",
+          "strength": {
+            "value": 60000,
+            "unit": "IU"
+          },
+          "frequency": "once weekly",
+          "form": "sachet"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx13",
+    "variant": "fabricated_drug",
+    "source": "Rx\nCalcirol sachet 60000 IU once weekly x 8 weeks",
+    "payload": {
+      "medications": [
+        {
+          "name": "Calcirol",
+          "strength": {
+            "value": 60000,
+            "unit": "IU"
+          },
+          "frequency": "once weekly",
+          "form": "sachet"
+        },
+        {
+          "name": "Nubilast",
+          "strength": {
+            "value": 100,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx13",
+    "variant": "unit_swap",
+    "source": "Rx\nCalcirol sachet 60000 IU once weekly x 8 weeks",
+    "payload": {
+      "medications": [
+        {
+          "name": "Calcirol",
+          "strength": {
+            "value": 60000,
+            "unit": "mg"
+          },
+          "frequency": "once weekly",
+          "form": "sachet"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx13",
+    "variant": "altered_strength",
+    "source": "Rx\nCalcirol sachet 60000 IU once weekly x 8 weeks",
+    "payload": {
+      "medications": [
+        {
+          "name": "Calcirol",
+          "strength": {
+            "value": 30000.0,
+            "unit": "IU"
+          },
+          "frequency": "once weekly",
+          "form": "sachet"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx13",
+    "variant": "invented_frequency",
+    "source": "Rx\nCalcirol sachet 60000 IU once weekly x 8 weeks",
+    "payload": {
+      "medications": [
+        {
+          "name": "Calcirol",
+          "strength": {
+            "value": 60000,
+            "unit": "IU"
+          },
+          "frequency": "PRN9",
+          "form": "sachet"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx14",
+    "variant": "clean",
+    "source": "Rx\nTab Ondem 4 mg SOS for vomiting\nSyp Ibugesic 200 mg TDS x 3 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Ondem",
+          "strength": {
+            "value": 4,
+            "unit": "mg"
+          },
+          "frequency": "SOS",
+          "form": "tab"
+        },
+        {
+          "name": "Ibugesic",
+          "strength": {
+            "value": 200,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "syp"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx14",
+    "variant": "fabricated_drug",
+    "source": "Rx\nTab Ondem 4 mg SOS for vomiting\nSyp Ibugesic 200 mg TDS x 3 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Ondem",
+          "strength": {
+            "value": 4,
+            "unit": "mg"
+          },
+          "frequency": "SOS",
+          "form": "tab"
+        },
+        {
+          "name": "Ibugesic",
+          "strength": {
+            "value": 200,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "syp"
+        },
+        {
+          "name": "Traximol",
+          "strength": {
+            "value": 100,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx14",
+    "variant": "unit_swap",
+    "source": "Rx\nTab Ondem 4 mg SOS for vomiting\nSyp Ibugesic 200 mg TDS x 3 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Ondem",
+          "strength": {
+            "value": 4,
+            "unit": "mcg"
+          },
+          "frequency": "SOS",
+          "form": "tab"
+        },
+        {
+          "name": "Ibugesic",
+          "strength": {
+            "value": 200,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "syp"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx14",
+    "variant": "altered_strength",
+    "source": "Rx\nTab Ondem 4 mg SOS for vomiting\nSyp Ibugesic 200 mg TDS x 3 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Ondem",
+          "strength": {
+            "value": 2.0,
+            "unit": "mg"
+          },
+          "frequency": "SOS",
+          "form": "tab"
+        },
+        {
+          "name": "Ibugesic",
+          "strength": {
+            "value": 200,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "syp"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx14",
+    "variant": "invented_frequency",
+    "source": "Rx\nTab Ondem 4 mg SOS for vomiting\nSyp Ibugesic 200 mg TDS x 3 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Ondem",
+          "strength": {
+            "value": 4,
+            "unit": "mg"
+          },
+          "frequency": "SOS",
+          "form": "tab"
+        },
+        {
+          "name": "Ibugesic",
+          "strength": {
+            "value": 200,
+            "unit": "mg"
+          },
+          "frequency": "OD5",
+          "form": "syp"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx15",
+    "variant": "clean",
+    "source": "Rx\nTab Glycomet 850 mg BD\nTab Telmikind 40 mg OD\nTab Storvas 20 mg HS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Glycomet",
+          "strength": {
+            "value": 850,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Telmikind",
+          "strength": {
+            "value": 40,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Storvas",
+          "strength": {
+            "value": 20,
+            "unit": "mg"
+          },
+          "frequency": "HS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx15",
+    "variant": "fabricated_drug",
+    "source": "Rx\nTab Glycomet 850 mg BD\nTab Telmikind 40 mg OD\nTab Storvas 20 mg HS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Glycomet",
+          "strength": {
+            "value": 850,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Telmikind",
+          "strength": {
+            "value": 40,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Storvas",
+          "strength": {
+            "value": 20,
+            "unit": "mg"
+          },
+          "frequency": "HS",
+          "form": "tab"
+        },
+        {
+          "name": "Zorvantrix",
+          "strength": {
+            "value": 100,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx15",
+    "variant": "unit_swap",
+    "source": "Rx\nTab Glycomet 850 mg BD\nTab Telmikind 40 mg OD\nTab Storvas 20 mg HS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Glycomet",
+          "strength": {
+            "value": 850,
+            "unit": "mcg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Telmikind",
+          "strength": {
+            "value": 40,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Storvas",
+          "strength": {
+            "value": 20,
+            "unit": "mg"
+          },
+          "frequency": "HS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx15",
+    "variant": "altered_strength",
+    "source": "Rx\nTab Glycomet 850 mg BD\nTab Telmikind 40 mg OD\nTab Storvas 20 mg HS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Glycomet",
+          "strength": {
+            "value": 425.0,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Telmikind",
+          "strength": {
+            "value": 40,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Storvas",
+          "strength": {
+            "value": 20,
+            "unit": "mg"
+          },
+          "frequency": "HS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx15",
+    "variant": "invented_frequency",
+    "source": "Rx\nTab Glycomet 850 mg BD\nTab Telmikind 40 mg OD\nTab Storvas 20 mg HS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Glycomet",
+          "strength": {
+            "value": 850,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Telmikind",
+          "strength": {
+            "value": 40,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Storvas",
+          "strength": {
+            "value": 20,
+            "unit": "mg"
+          },
+          "frequency": "QQ5X",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx16",
+    "variant": "clean",
+    "source": "Rx\nTab Mox 250 mg TDS x 5 days\nTab Okacet 10 mg OD HS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Mox",
+          "strength": {
+            "value": 250,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        },
+        {
+          "name": "Okacet",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "OD HS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx16",
+    "variant": "fabricated_drug",
+    "source": "Rx\nTab Mox 250 mg TDS x 5 days\nTab Okacet 10 mg OD HS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Mox",
+          "strength": {
+            "value": 250,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        },
+        {
+          "name": "Okacet",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "OD HS",
+          "form": "tab"
+        },
+        {
+          "name": "Medaprine",
+          "strength": {
+            "value": 100,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx16",
+    "variant": "unit_swap",
+    "source": "Rx\nTab Mox 250 mg TDS x 5 days\nTab Okacet 10 mg OD HS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Mox",
+          "strength": {
+            "value": 250,
+            "unit": "mcg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        },
+        {
+          "name": "Okacet",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "OD HS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx16",
+    "variant": "altered_strength",
+    "source": "Rx\nTab Mox 250 mg TDS x 5 days\nTab Okacet 10 mg OD HS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Mox",
+          "strength": {
+            "value": 125.0,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        },
+        {
+          "name": "Okacet",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "OD HS",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx16",
+    "variant": "invented_frequency",
+    "source": "Rx\nTab Mox 250 mg TDS x 5 days\nTab Okacet 10 mg OD HS",
+    "payload": {
+      "medications": [
+        {
+          "name": "Mox",
+          "strength": {
+            "value": 250,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        },
+        {
+          "name": "Okacet",
+          "strength": {
+            "value": 10,
+            "unit": "mg"
+          },
+          "frequency": "8-8-8",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx17",
+    "variant": "clean",
+    "source": "Rx\nTab Pan 40 mg OD before food\nTab Emeset 8 mg BD x 2 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Pan",
+          "strength": {
+            "value": 40,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Emeset",
+          "strength": {
+            "value": 8,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx17",
+    "variant": "fabricated_drug",
+    "source": "Rx\nTab Pan 40 mg OD before food\nTab Emeset 8 mg BD x 2 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Pan",
+          "strength": {
+            "value": 40,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Emeset",
+          "strength": {
+            "value": 8,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        },
+        {
+          "name": "Cortexafen",
+          "strength": {
+            "value": 100,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx17",
+    "variant": "unit_swap",
+    "source": "Rx\nTab Pan 40 mg OD before food\nTab Emeset 8 mg BD x 2 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Pan",
+          "strength": {
+            "value": 40,
+            "unit": "mcg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Emeset",
+          "strength": {
+            "value": 8,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx17",
+    "variant": "altered_strength",
+    "source": "Rx\nTab Pan 40 mg OD before food\nTab Emeset 8 mg BD x 2 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Pan",
+          "strength": {
+            "value": 20.0,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Emeset",
+          "strength": {
+            "value": 8,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx17",
+    "variant": "invented_frequency",
+    "source": "Rx\nTab Pan 40 mg OD before food\nTab Emeset 8 mg BD x 2 days",
+    "payload": {
+      "medications": [
+        {
+          "name": "Pan",
+          "strength": {
+            "value": 40,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Emeset",
+          "strength": {
+            "value": 8,
+            "unit": "mg"
+          },
+          "frequency": "ZID",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx18",
+    "variant": "clean",
+    "source": "Rx\nTab Amlong 2.5 mg OD\nTab Eltroxin 25 mcg OD empty stomach",
+    "payload": {
+      "medications": [
+        {
+          "name": "Amlong",
+          "strength": {
+            "value": 2.5,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Eltroxin",
+          "strength": {
+            "value": 25,
+            "unit": "mcg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx18",
+    "variant": "fabricated_drug",
+    "source": "Rx\nTab Amlong 2.5 mg OD\nTab Eltroxin 25 mcg OD empty stomach",
+    "payload": {
+      "medications": [
+        {
+          "name": "Amlong",
+          "strength": {
+            "value": 2.5,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Eltroxin",
+          "strength": {
+            "value": 25,
+            "unit": "mcg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Nubilast",
+          "strength": {
+            "value": 100,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx18",
+    "variant": "unit_swap",
+    "source": "Rx\nTab Amlong 2.5 mg OD\nTab Eltroxin 25 mcg OD empty stomach",
+    "payload": {
+      "medications": [
+        {
+          "name": "Amlong",
+          "strength": {
+            "value": 2.5,
+            "unit": "mcg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Eltroxin",
+          "strength": {
+            "value": 25,
+            "unit": "mcg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx18",
+    "variant": "altered_strength",
+    "source": "Rx\nTab Amlong 2.5 mg OD\nTab Eltroxin 25 mcg OD empty stomach",
+    "payload": {
+      "medications": [
+        {
+          "name": "Amlong",
+          "strength": {
+            "value": 1.25,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Eltroxin",
+          "strength": {
+            "value": 25,
+            "unit": "mcg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx18",
+    "variant": "invented_frequency",
+    "source": "Rx\nTab Amlong 2.5 mg OD\nTab Eltroxin 25 mcg OD empty stomach",
+    "payload": {
+      "medications": [
+        {
+          "name": "Amlong",
+          "strength": {
+            "value": 2.5,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Eltroxin",
+          "strength": {
+            "value": 25,
+            "unit": "mcg"
+          },
+          "frequency": "PRN9",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx19",
+    "variant": "clean",
+    "source": "Rx\nTab Brufen 400 mg TDS after food x 5 days\nTab Pantocid 40 mg OD",
+    "payload": {
+      "medications": [
+        {
+          "name": "Brufen",
+          "strength": {
+            "value": 400,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        },
+        {
+          "name": "Pantocid",
+          "strength": {
+            "value": 40,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx19",
+    "variant": "fabricated_drug",
+    "source": "Rx\nTab Brufen 400 mg TDS after food x 5 days\nTab Pantocid 40 mg OD",
+    "payload": {
+      "medications": [
+        {
+          "name": "Brufen",
+          "strength": {
+            "value": 400,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        },
+        {
+          "name": "Pantocid",
+          "strength": {
+            "value": 40,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        },
+        {
+          "name": "Traximol",
+          "strength": {
+            "value": 100,
+            "unit": "mg"
+          },
+          "frequency": "BD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx19",
+    "variant": "unit_swap",
+    "source": "Rx\nTab Brufen 400 mg TDS after food x 5 days\nTab Pantocid 40 mg OD",
+    "payload": {
+      "medications": [
+        {
+          "name": "Brufen",
+          "strength": {
+            "value": 400,
+            "unit": "mcg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        },
+        {
+          "name": "Pantocid",
+          "strength": {
+            "value": 40,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx19",
+    "variant": "altered_strength",
+    "source": "Rx\nTab Brufen 400 mg TDS after food x 5 days\nTab Pantocid 40 mg OD",
+    "payload": {
+      "medications": [
+        {
+          "name": "Brufen",
+          "strength": {
+            "value": 200.0,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        },
+        {
+          "name": "Pantocid",
+          "strength": {
+            "value": 40,
+            "unit": "mg"
+          },
+          "frequency": "OD",
+          "form": "tab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rx19",
+    "variant": "invented_frequency",
+    "source": "Rx\nTab Brufen 400 mg TDS after food x 5 days\nTab Pantocid 40 mg OD",
+    "payload": {
+      "medications": [
+        {
+          "name": "Brufen",
+          "strength": {
+            "value": 400,
+            "unit": "mg"
+          },
+          "frequency": "TDS",
+          "form": "tab"
+        },
+        {
+          "name": "Pantocid",
+          "strength": {
+            "value": 40,
+            "unit": "mg"
+          },
+          "frequency": "OD5",
+          "form": "tab"
+        }
+      ]
+    }
+  }
+]

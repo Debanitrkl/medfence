@@ -1,0 +1,39 @@
+{
+  "version": "rulepack-0.1.0+refdata-2026.07.0-seed",
+  "thresholds": {
+    "coverage": 0.6,
+    "name_fuzzy_pass": 0.88,
+    "name_fuzzy_abstain": 0.65,
+    "refdata_fuzzy_pass": 0.9,
+    "ocr_confidence_floor": 0.5
+  },
+  "drugs": {
+    "paracetamol": {"salt": "paracetamol", "aliases": ["acetaminophen", "crocin", "dolo", "calpol", "pcm"], "forms": ["tab", "syp", "drops", "inj"], "strengths": [{"value": "500", "unit": "mg"}, {"value": "650", "unit": "mg"}, {"value": "1000", "unit": "mg"}, {"value": "125", "unit": "mg"}, {"value": "250", "unit": "mg"}]},
+    "amoxicillin": {"salt": "amoxicillin", "aliases": ["mox", "amoxil"], "forms": ["cap", "tab", "syp"], "strengths": [{"value": "250", "unit": "mg"}, {"value": "500", "unit": "mg"}]},
+    "amoxicillin-clavulanate": {"salt": "amoxicillin+clavulanic acid", "aliases": ["augmentin", "clavam", "moxikind cv", "amoxyclav"], "forms": ["tab", "syp", "inj"], "strengths": [{"value": "375", "unit": "mg"}, {"value": "625", "unit": "mg"}, {"value": "1000", "unit": "mg"}]},
+    "azithromycin": {"salt": "azithromycin", "aliases": ["azithral", "azee", "zithromax"], "forms": ["tab", "syp"], "strengths": [{"value": "250", "unit": "mg"}, {"value": "500", "unit": "mg"}, {"value": "100", "unit": "mg"}, {"value": "200", "unit": "mg"}]},
+    "metformin": {"salt": "metformin", "aliases": ["glycomet", "glucophage", "gluformin"], "forms": ["tab"], "strengths": [{"value": "500", "unit": "mg"}, {"value": "850", "unit": "mg"}, {"value": "1000", "unit": "mg"}]},
+    "glimepiride": {"salt": "glimepiride", "aliases": ["amaryl", "zoryl", "glimestar"], "forms": ["tab"], "strengths": [{"value": "1", "unit": "mg"}, {"value": "2", "unit": "mg"}, {"value": "3", "unit": "mg"}, {"value": "4", "unit": "mg"}]},
+    "telmisartan": {"salt": "telmisartan", "aliases": ["telma", "telmikind", "telsar"], "forms": ["tab"], "strengths": [{"value": "20", "unit": "mg"}, {"value": "40", "unit": "mg"}, {"value": "80", "unit": "mg"}]},
+    "amlodipine": {"salt": "amlodipine", "aliases": ["amlong", "amlokind", "stamlo"], "forms": ["tab"], "strengths": [{"value": "2.5", "unit": "mg"}, {"value": "5", "unit": "mg"}, {"value": "10", "unit": "mg"}]},
+    "atorvastatin": {"salt": "atorvastatin", "aliases": ["atorva", "lipitor", "storvas", "tonact"], "forms": ["tab"], "strengths": [{"value": "10", "unit": "mg"}, {"value": "20", "unit": "mg"}, {"value": "40", "unit": "mg"}, {"value": "80", "unit": "mg"}]},
+    "pantoprazole": {"salt": "pantoprazole", "aliases": ["pan", "pantocid", "pantop"], "forms": ["tab", "inj"], "strengths": [{"value": "20", "unit": "mg"}, {"value": "40", "unit": "mg"}]},
+    "omeprazole": {"salt": "omeprazole", "aliases": ["omez", "omee"], "forms": ["cap"], "strengths": [{"value": "10", "unit": "mg"}, {"value": "20", "unit": "mg"}, {"value": "40", "unit": "mg"}]},
+    "rabeprazole": {"salt": "rabeprazole", "aliases": ["razo", "rabekind", "rablet"], "forms": ["tab"], "strengths": [{"value": "10", "unit": "mg"}, {"value": "20", "unit": "mg"}]},
+    "domperidone": {"salt": "domperidone", "aliases": ["domstal", "vomistop"], "forms": ["tab", "syp"], "strengths": [{"value": "10", "unit": "mg"}, {"value": "30", "unit": "mg"}]},
+    "ondansetron": {"salt": "ondansetron", "aliases": ["emeset", "ondem", "zofer"], "forms": ["tab", "syp", "inj"], "strengths": [{"value": "4", "unit": "mg"}, {"value": "8", "unit": "mg"}]},
+    "cetirizine": {"salt": "cetirizine", "aliases": ["cetzine", "alerid", "okacet", "zyrtec"], "forms": ["tab", "syp"], "strengths": [{"value": "5", "unit": "mg"}, {"value": "10", "unit": "mg"}]},
+    "levocetirizine": {"salt": "levocetirizine", "aliases": ["levocet", "xyzal", "teczine"], "forms": ["tab", "syp"], "strengths": [{"value": "5", "unit": "mg"}]},
+    "montelukast": {"salt": "montelukast", "aliases": ["montair", "montek", "singulair"], "forms": ["tab"], "strengths": [{"value": "4", "unit": "mg"}, {"value": "5", "unit": "mg"}, {"value": "10", "unit": "mg"}]},
+    "salbutamol": {"salt": "salbutamol", "aliases": ["asthalin", "ventolin", "albuterol"], "forms": ["inhaler", "syp", "respules", "tab"], "strengths": [{"value": "100", "unit": "mcg"}, {"value": "2", "unit": "mg"}, {"value": "4", "unit": "mg"}]},
+    "budesonide": {"salt": "budesonide", "aliases": ["budecort", "pulmicort"], "forms": ["inhaler", "respules"], "strengths": [{"value": "100", "unit": "mcg"}, {"value": "200", "unit": "mcg"}, {"value": "400", "unit": "mcg"}, {"value": "0.5", "unit": "mg"}, {"value": "1", "unit": "mg"}]},
+    "levothyroxine": {"salt": "levothyroxine", "aliases": ["thyronorm", "eltroxin", "thyrox"], "forms": ["tab"], "strengths": [{"value": "12.5", "unit": "mcg"}, {"value": "25", "unit": "mcg"}, {"value": "50", "unit": "mcg"}, {"value": "75", "unit": "mcg"}, {"value": "100", "unit": "mcg"}, {"value": "125", "unit": "mcg"}, {"value": "150", "unit": "mcg"}]},
+    "ibuprofen": {"salt": "ibuprofen", "aliases": ["brufen", "ibugesic"], "forms": ["tab", "syp"], "strengths": [{"value": "200", "unit": "mg"}, {"value": "400", "unit": "mg"}, {"value": "600", "unit": "mg"}]},
+    "diclofenac": {"salt": "diclofenac", "aliases": ["voveran", "dynapar", "diclomol"], "forms": ["tab", "inj", "gel"], "strengths": [{"value": "50", "unit": "mg"}, {"value": "75", "unit": "mg"}, {"value": "100", "unit": "mg"}]},
+    "cefixime": {"salt": "cefixime", "aliases": ["taxim o", "cefspan", "zifi"], "forms": ["tab", "syp"], "strengths": [{"value": "100", "unit": "mg"}, {"value": "200", "unit": "mg"}, {"value": "50", "unit": "mg"}]},
+    "ciprofloxacin": {"salt": "ciprofloxacin", "aliases": ["ciplox", "cifran"], "forms": ["tab", "eye drops", "inj"], "strengths": [{"value": "250", "unit": "mg"}, {"value": "500", "unit": "mg"}, {"value": "750", "unit": "mg"}]},
+    "metronidazole": {"salt": "metronidazole", "aliases": ["flagyl", "metrogyl"], "forms": ["tab", "syp", "inj"], "strengths": [{"value": "200", "unit": "mg"}, {"value": "400", "unit": "mg"}]},
+    "chlorpheniramine": {"salt": "chlorpheniramine maleate", "aliases": ["cpm", "avil"], "forms": ["tab", "syp"], "strengths": [{"value": "4", "unit": "mg"}, {"value": "25", "unit": "mg"}]},
+    "vitamin d3": {"salt": "cholecalciferol", "aliases": ["calcirol", "uprise d3", "d rise"], "forms": ["sachet", "tab", "cap"], "strengths": [{"value": "60000", "unit": "iu"}, {"value": "1000", "unit": "iu"}, {"value": "2000", "unit": "iu"}]}
+  }
+}

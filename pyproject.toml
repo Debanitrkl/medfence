@@ -1,0 +1,82 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medfence"
+version = "0.1.0"
+description = "Deterministic, fail-closed verification harness for clinical LLM outputs"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Debanit Panigrahi", email = "d.panigrahi.nitrkl@gmail.com" }]
+keywords = [
+  "llm", "verification", "clinical", "healthcare", "hallucination",
+  "guardrails", "fail-closed", "prescription", "grounding",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Healthcare Industry",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Debanitrkl/medfence"
+Repository = "https://github.com/Debanitrkl/medfence"
+Issues = "https://github.com/Debanitrkl/medfence/issues"
+
+[dependency-groups]
+dev = [
+  "pytest>=8.2",
+  "pytest-cov>=5",
+  "hypothesis>=6.100",
+  "jsonschema>=4.21",
+  "ruff>=0.5",
+  "mypy>=1.10",
+]
+
+[tool.setuptools]
+packages = ["medfence", "medfence.checks"]
+
+[tool.setuptools.package-data]
+medfence = ["data/*.json", "py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["scripts"]
+addopts = "-q --strict-markers"
+markers = [
+  "golden: golden-set gate tests (the benchmark as a hard CI gate)",
+  "slow: heavy property-based runs",
+]
+
+[tool.coverage.run]
+branch = true
+source = ["medfence"]
+
+[tool.coverage.report]
+exclude_also = [
+  "if __name__ == .__main__.:",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+files = ["medfence"]
