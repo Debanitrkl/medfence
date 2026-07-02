@@ -1,0 +1,46 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.11", "3.12", "3.13", "3.14"]
+    env:
+      HYPOTHESIS_PROFILE: ci
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "${{ matrix.python }}"
+
+      - name: install
+        run: uv sync --group dev
+
+      - name: lint
+        run: |
+          uv run ruff check .
+          uv run ruff format --check .
+
+      - name: types
+        if: matrix.python == '3.14'
+        run: uv run mypy medfence
+
+      - name: tests (unit + property + metamorphic + golden gate)
+        run: uv run pytest --cov=medfence --cov-branch --cov-fail-under=95
+
+      - name: golden set drift
+        run: |
+          uv run python scripts/make_golden.py
+          git diff --exit-code golden/
+
+      - name: benchmark table
+        if: matrix.python == '3.14'
+        run: uv run python scripts/benchmark.py | tee -a "$GITHUB_STEP_SUMMARY"
